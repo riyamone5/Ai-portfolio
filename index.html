@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riya Mone | Aspiring Attorney & Developer</title>
+    <style>
+        /* Pink Theme Palette */
+        :root {
+            --primary-pink: #ff85a2;
+            --light-pink: #fce4ec;
+            --dark-pink: #f06292;
+            --text-color: #4a4a4a;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-pink);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--white);
+            padding: 2rem 10%;
+            text-align: center;
+            border-bottom: 5px solid var(--primary-pink);
+        }
+
+        h1 {
+            color: var(--dark-pink);
+            margin: 0;
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-style: italic;
+            color: var(--primary-pink);
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--dark-pink);
+            border-left: 5px solid var(--primary-pink);
+            padding-left: 15px;
+            margin-top: 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 1rem;
+        }
+
+        .card {
+            background: var(--light-pink);
+            padding: 1.5rem;
+            border-radius: 10px;
+            border: 1px solid var(--primary-pink);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--dark-pink);
+        }
+
+        /* Video Embed Styling */
+        .video-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .video-item {
+            text-align: center;
+        }
+
+        iframe {
+            width: 100%;
+            height: 450px;
+            border-radius: 10px;
+            border: 3px solid var(--primary-pink);
+            background: #000;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--dark-pink);
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-pink);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: var(--dark-pink);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Riya Mone</h1>
+        <p class="subtitle">Aspiring Attorney | Logical Thinker | Creator</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am driven to uphold the law and make sure everyone is treated fairly. My personal career goal is to become an Attorney, a lawyer, who works on important cases that affect people’s rights. To achieve this, I will focus on my education in high school, study law or government in college, and then attend law school. I plan to work with practicing lawyers to learn how to handle cases.</p>
+            <p>This career is my choice because I want to use my strong thinking skills to provide ethical representation and help people find justice.</p>
+        </section>
+
+        <section id="qualities">
+            <h2>Skills & Experience</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Analytical Reasoning</h3>
+                    <p>As a member of the Emerald High School Basketball Team, I analyze plays and strategize with teammates, skills necessary for preparing legal arguments.</p>
+                </div>
+                <div class="card">
+                    <h3>Academic Excellence</h3>
+                    <p>Earning a place on the Principal’s Honor Roll demonstrates my diligence and commitment to academic rigor.</p>
+                </div>
+                <div class="card">
+                    <h3>Communication</h3>
+                    <p>My involvement in the school’s dance program and 4 years of Spanish have refined my ability to persuade and connect with diverse backgrounds.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio">
+            <h2>App Development Projects</h2>
+            <p>In addition to my legal aspirations, I enjoy exploring technology. Here are two applications I have developed:</p>
+            
+            <div class="video-container">
+                <div class="video-item">
+                    <h3>Hit the Chick Game</h3>
+                    <iframe src="https://drive.google.com/file/d/1woMqLvt2S7cEDgK_Xq1YEM0w8uW2TWB6xh9EPC8iiCI/preview" allow="autoplay"></iframe>
+                    [cite_start]<p>A fast-paced reflex game designed to challenge accuracy and timing. [cite: 2]</p>
+                </div>
+
+                <div class="video-item">
+                    <h3>Creative Notes App</h3>
+                    <iframe src="https://drive.google.com/file/d/1jeSLftLo6sgBJt1Od-pY5O4f5y5R6AxX43eeclmNUQQ/preview" allow="autoplay"></iframe>
+                    [cite_start]<p>A versatile app that allows users to take notes and draw on any surface using customizable pens. [cite: 1]</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" style="text-align: center;">
+            <h2>Get In Touch</h2>
+            <p>I invite you to reach out if you'd like to discuss my experience or future goals.</p>
+            <a href="mailto:mone9595@mydusd.org" class="btn">Send an Email</a>
+        </section>
+
+    </div>
+
+    <footer>
+        &copy; 2026 Riya Mone Portfolio. All Rights Reserved.
+    </footer>
+
+</body>
+</html>
